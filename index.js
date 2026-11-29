@@ -11,8 +11,21 @@
 
 function filterlogs(input){
     
-
-
-    return input.filter(i=>i.customerId!=null && i.messages>0).map(()=>{})
+    return input.filter(i=>i.customerId!=null && i.messages>0).map((i)=>{
+        return{
+        sessionId:i.sessionId,
+        customerId:i.customerId,
+        engagmentscore:i.messages*10}
+    })
     
+}
+
+//prices=[100,200,300]
+function filterprice(input){
+    return input.map((i)=>{
+        return {
+            original:i,
+            aftergst:i*1.18
+        }
+    })
 }
