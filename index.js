@@ -10,19 +10,9 @@
 // return objects with sessionId, customerId, and engagementScore.
 
 function filterlogs(input){
-    for(let i=0;i<input.length;i++){
-        if(input[i].customerId==null || input[i].messages==0){
-            input[i].remove();
-        }
-    }
-    for(let i=0;i<input.length;i++){
-        let engagementScore=input[i].messages*10;
-        input[i].push(engagementScore)
-        // return {
-        //     sessionId:input.sessionId,
-        //     customerId:input.customerId,
-        //     engagementScore
-        // }
-    }
+    
+
+
+    return input.filter(i=>i.customerId!=null && i.messages>0).map(()=>{})
     
 }
