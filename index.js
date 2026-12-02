@@ -32,7 +32,9 @@ function filterprice(input){
 
 function agg(input){
     return input.reduce((i,p)=>{
-
         return i+p;
     },0)
 }
+
+
+
