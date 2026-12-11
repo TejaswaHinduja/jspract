@@ -10,3 +10,6 @@
 // All 10,000+ daily records must be processed without exceeding 50 concurrent DB connections
 // Task: Write the pseudocode for syncDailyMetrics(date) that orchestrates this pipeline with proper concurrency control,
 //  error handling for individual record failures, and ensures all writes complete before the function resolves.
+
+const {chatId,agentId,messageCount}=fetchChatSummaries(date)
+const {dept,hireDate}=getEmployeeDetails(agentId)
