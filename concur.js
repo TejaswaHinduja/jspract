@@ -14,10 +14,14 @@
 
 
 try{
-    const {chatId,agentId,messageCount}=await fetchChatSummaries(date)
-    const {dept,hireDate}=await getEmployeeDetails(agentId)
+    
+   
     async function syncDailyMetrics(date){
+        const {chatId,agentId,messageCount}=await fetchChatSummaries(date)
 
+        const {dept,hireDate}=await getEmployeeDetails(agentId)
+
+        const batch
     }
 
 
